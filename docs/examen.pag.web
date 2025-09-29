@@ -1,0 +1,73 @@
+# examen
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<title>Evidencia-5</title>
+<style>
+body{background-color:#F3E8FF;}
+</style>
+</head>
+<body>
+<h1 align="center"><a name="arriba" id="arriba"></a>CBTis 116</h1>
+<h2 align="center">Construye p&aacute;ginas web</h2>
+<h3 align="center">Rodriguez Rodriguez F&aacute;tima ,Mej&iacute;aCruz Heidy Clarisa</h3>
+<h4 align="center">Profe: Kenia Adolfina Olachea Torres</h4>
+<hr />
+<h2 align="center">Las estaciones del año </h2>
+<blockquote>
+  <blockquote>
+    <p><a href="#texto1">¿Por qu&eacute; se crean las estaciones del año?</a></p>
+    <p><a href="#texto2">La primavera: Renacimiento de la Naturaleza</a></p>
+    <p><a href="#texto3">El Verano: Calor y Energía</a></p>
+    <p><a href="#texto4">El Otoño: La Transición hacia el Frío</a></p>
+    <p><a href="#texto5">El Invierno: Frío y Descanso</a></p>
+    <p>&nbsp;</p>
+    <p>&nbsp;</p>
+    <p>&nbsp;</p>
+    <p>&nbsp;</p>
+    <p>&nbsp;</p>
+    <p><a name="texto1" id="texto1"></a>¿Por qué se crean las estaciones del año?</p>
+  </blockquote>
+     <p>Las estaciones del año son fenómenos naturales que ocurren debido a la inclinación axial de la Tierra y su órbita alrededor del Sol. La Tierra está inclinada aproximadamente 23,5 grados en relación a su eje de rotación, lo que significa que no todo el planeta recibe la misma cantidad de luz solar a lo largo del año.Este ángulo de inclinación provoca que, conforme la Tierra se mueve alrededor del Sol, la intensidad y la distribución de la radiación solar cambien en distintas épocas del año. Como resultado, se originan las estaciones del año: primavera, verano, otoño e invierno.</p>
+     <p>Cada estación se caracteriza por una combinación de factores climáticos, como la temperatura, la cantidad de horas de luz diurna y las condiciones meteorológicas. En un hemisferio, cuando la Tierra se encuentra más cerca del Sol, experimenta el verano, con temperaturas altas y días largos. Por el contrario, cuando ese hemisferio está más alejado del Sol, es invierno, una estación más fría con días cortos. La primavera y el otoño, por su parte, son períodos intermedios de transición, con temperaturas más moderadas y una duración del día en equilibrio.</p>
+     <p>Estos cambios no solo tienen implicaciones climáticas, sino que también afectan a los seres vivos. Las estaciones influyen en los ciclos de crecimiento de las plantas, las migraciones animales, la actividad humana y los ecosistemas en general. Las estaciones también son fundamentales para las actividades agrícolas, como la siembra y cosecha, ya que las diferentes temperaturas y precipitaciones a lo largo del año determinan qué cultivos pueden prosperar en una región determinada.</p>
+     <p>Además, las estaciones han sido históricamente significativas en las culturas humanas, con festividades y celebraciones que marcan el inicio de cada una. Desde la antigüedad, las estaciones han guiado el calendario agrícola, social y religioso, simbolizando ritmos de vida y renovación. En definitiva, las estaciones del año no solo reflejan los cambios climáticos, sino que también han forjado las costumbres y actividades que caracterizan a diversas civilizaciones.</p>
+     <p><a href="#arriba">Regresar</a></p>
+    <blockquote>
+     <p><a name="texto2" id="texto2"></a>La primavera: Renacimiento de la Naturaleza</p>
+   </blockquote>
+     <p>La primavera es una estación que simboliza la renovación y el renacimiento. En el hemisferio norte, comienza alrededor del 21 de marzo y en el hemisferio sur aproximadamente el 23 de septiembre. Es un período que marca la transición entre el frío invierno y el calor del verano. A medida que la Tierra se acerca al Sol, las temperaturas comienzan a subir, los días se alargan y el clima se vuelve más moderado. Este cambio tiene un impacto directo en los ecosistemas, activando un ciclo de vida que había estado en pausa durante los meses de frío.</p>  
+     <p>Una de las características más distintivas de la primavera es el florecimiento de las plantas. Durante esta estación, los árboles y flores que habían perdido sus hojas en el otoño comienzan a brotar nuevamente. Las temperaturas moderadas y las lluvias frecuentes crean un ambiente ideal para el crecimiento de la vegetación. Las plantas desarrollan nuevas hojas, flores y frutos, y el paisaje se llena de colores vivos, desde el verde de los pastos hasta los colores intensos de las flores. Este resurgimiento de la vida vegetal es crucial para los ecosistemas, ya que provee alimento y refugio para una gran variedad de animales.</p>
+     <p>El reino animal también experimenta una revitalización en primavera. Muchos animales, especialmente los mamíferos, entran en su período de reproducción, dado que las condiciones más cálidas y los recursos abundantes permiten el cuidado de sus crías. En los bosques y campos, es común escuchar el canto de las aves migratorias que regresan a sus nidos. Además, es la época en la que varios insectos, como las abejas y mariposas, comienzan su ciclo de vida, ayudando a la polinización de las plantas.</p>
+     <p>Para los seres humanos, la primavera representa una época de cambios positivos, de nuevos comienzos. Es una estación en la que las actividades al aire libre se vuelven más comunes. Muchas personas disfrutan de los paseos por la naturaleza, la jardinería y la práctica de deportes como el senderismo o el ciclismo. En cuanto a la agricultura, la primavera es una temporada clave para la siembra de cultivos como frutas, vegetales y granos. Las lluvias frecuentes ayudan a preparar el suelo para la germinación de las semillas.</p>
+     <p>Desde un punto de vista cultural, la primavera está asociada con la celebración de la vida. En muchas culturas, esta estación es el momento de realizar festivales que celebran la fertilidad, el crecimiento y la renovación. En el cristianismo, la Pascua, que se celebra en primavera, simboliza la resurrección y la renovación de la vida. Las tradiciones de decoración de huevos y flores son comunes en muchos países, como una representación simbólica de la fertilidad y el regreso de la vida tras el largo invierno.</p>
+     <p><a href="#arriba">Regresar</a></p>
+    <blockquote>
+     <p><a name="texto3" id="texto3"></a>El Verano: Calor y Energía</p>
+   </blockquote>
+     <p>El verano es la estación más calurosa del año y se caracteriza por días largos y noches cortas. En el hemisferio norte, comienza alrededor del 21 de junio y en el hemisferio sur alrededor del 21 de diciembre. Durante esta estación, la Tierra se encuentra en su posición más cercana al Sol, lo que provoca un aumento significativo en la radiación solar que recibe el planeta. Este calor no solo afecta las temperaturas, sino que también influye en los comportamientos de la flora y la fauna.</p>
+<p>El verano es el período de mayor crecimiento en las plantas. La fotosíntesis alcanza su punto máximo, permitiendo que las plantas absorban la luz solar y conviertan la energía solar en nutrientes. Los cultivos agrícolas, como el trigo, el maíz y las frutas, alcanzan su madurez y son cosechados en esta estación. Las plantas en los jardines, campos y bosques florecen y se desarrollan rápidamente, lo que transforma el paisaje en un espectáculo visual de colores vibrantes. En algunos casos, el calor extremo también puede generar condiciones de sequía, lo que dificulta la disponibilidad de agua y puede afectar la producción agrícola.</p>
+<p>El reino animal, por su parte, aprovecha el calor para ser más activo. Durante el verano, muchos animales aumentan su actividad, buscando alimento y procreando. Es común ver animales en su máximo esplendor físico, ya que las altas temperaturas favorecen la búsqueda de comida. Muchas especies migratorias también se desplazan a zonas más frías o más altas en busca de condiciones más adecuadas para su supervivencia.</p>
+<p>El verano es una época asociada con las vacaciones y el ocio. Las altas temperaturas invitan a las personas a salir al aire libre y disfrutar de actividades recreativas. Las playas, parques y lagos se llenan de personas que practican deportes acuáticos, realizan picnics o simplemente disfrutan de la naturaleza. En las ciudades, las terrazas, jardines y cafés al aire libre se convierten en los puntos de encuentro favoritos. Además, muchas culturas celebran el verano con festivales, conciertos y eventos sociales, aprovechando las largas horas de luz para realizar actividades nocturnas.</p>
+<p>Sin embargo, el verano también tiene sus desafíos. En algunas regiones, el calor puede ser extremo, lo que puede ocasionar problemas de salud, como golpes de calor o deshidratación. Los incendios forestales son más comunes debido a la alta temperatura y la falta de lluvias. A pesar de estos inconvenientes, el verano sigue siendo una estación llena de energía, vitalidad y abundancia.</p>
+<p><a href="#arriba">Regresar</a></p>
+<blockquote>
+     <p><a name="texto4" id="texto4"></a>El Otoño: La Transición hacia el Frío</p>
+    </blockquote>
+<p>El otoño es una estación que marca la transición entre el calor del verano y el frío invierno. En el hemisferio norte, comienza alrededor del 23 de septiembre, mientras que en el hemisferio sur inicia el 21 de marzo. Es una estación de cambios notables en la naturaleza, ya que las temperaturas empiezan a disminuir y los días se hacen más cortos. Este enfriamiento gradual da paso a un clima más fresco y más seco, lo que tiene efectos en la flora y fauna.</p>
+<p>Una de las características más visibles del otoño es el cambio de color de las hojas de los árboles. Los árboles de hoja caduca, como los robles, arces y álamos, pierden su follaje a medida que disminuye la cantidad de luz solar. Las hojas pasan de verdes a tonos dorados, rojos y naranjas antes de caer. Este proceso es una adaptación a la reducción de luz solar, y aunque a primera vista parece un deterioro, en realidad es una estrategia de conservación de energía para los árboles durante los meses fríos.</p>
+<p>El otoño es también la temporada de cosecha. Muchos de los cultivos sembrados en primavera y verano están listos para ser recogidos en esta estación, como manzanas, uvas, calabazas y otros frutos. Las familias y las comunidades se benefician de la abundancia de productos agrícolas, y la recolección de alimentos es una actividad central en la vida rural. A medida que los animales se preparan para el invierno, algunos empiezan a almacenar comida o a engordar para enfrentar los fríos meses de hibernación.</p>
+<p>En el reino animal, el otoño es una época de migración. Las aves migratorias comienzan a viajar hacia el sur en busca de temperaturas más cálidas, y otros animales se preparan para la hibernación. Es común ver ardillas recolectando nueces y otros alimentos para su invierno. Mientras tanto, las temperaturas frescas marcan el inicio de la temporada de enfermedades respiratorias, como resfriados y gripes, debido</p>
+<p><a href="#arriba">Regresar</a></p>
+<blockquote>
+      <p><a name="texto5" id="texto5"></a>El Invierno: Frío y Descanso</p>
+    </blockquote>
+<p>El invierno es la estación más fría del año, que comienza alrededor del 21 de diciembre en el hemisferio norte y el 21 de junio en el hemisferio sur. Durante esta época, los días son más cortos y las noches más largas, lo que da lugar a un clima generalmente frío y a veces severo. El invierno es el período en el que la Tierra se encuentra más alejada del Sol, lo que reduce la cantidad de luz solar que llega a la superficie.</p>
+<p>En la naturaleza, el invierno es una época de descanso. Muchas plantas entran en un estado de latencia, lo que significa que dejan de crecer temporalmente hasta que las temperaturas se calienten nuevamente. Los animales también se adaptan al frío, y algunos, como los osos, entran en hibernación. Otros animales, como las aves migratorias, se desplazan hacia zonas más cálidas para sobrevivir al invierno.</p>
+<p>En cuanto a las actividades humanas, el invierno es una estación que requiere preparación, especialmente en áreas donde las temperaturas son extremadamente bajas. La calefacción se vuelve crucial para mantener las casas cálidas, y las personas tienden a reducir las actividades al aire libre debido al frío. Sin embargo, hay deportes que son propios de esta estación, como el esquí y el patinaje sobre hielo, que atraen a muchas personas a las regiones montañosas o a las zonas más frías.</p>
+<p><a href="#arriba">Regresar </a>
+  <p>&nbsp; </p>
+  <p>&nbsp; </p>
+  <p>&nbsp; </p>
+</blockquote>
+</body>
